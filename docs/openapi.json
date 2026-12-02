@@ -211,7 +211,6 @@
             "description": "Name",
             "in": "query",
             "name": "name",
-            "required": true,
             "schema": {
               "type": "string"
             }
@@ -228,7 +227,6 @@
             "description": "File Name",
             "in": "query",
             "name": "filename",
-            "required": true,
             "schema": {
               "type": "string"
             }
