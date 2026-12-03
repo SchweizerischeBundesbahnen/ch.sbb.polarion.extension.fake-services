@@ -1,6 +1,7 @@
 package ch.sbb.polarion.extension.fake_services.rest.controller;
 
 import ch.sbb.polarion.extension.fake_services.rest.model.webhook.WebhookCall;
+import ch.sbb.polarion.extension.generic.rest.filter.Secured;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.Parameter;
 import io.swagger.v3.oas.annotations.media.Content;
@@ -114,6 +115,7 @@ public class WebhookApiController {
 
     @GET
     @Path("/manage/calls")
+    @Secured
     @Produces(MediaType.APPLICATION_JSON)
     @Operation(summary = "Get the recorded calls",
             responses = {
@@ -130,6 +132,7 @@ public class WebhookApiController {
 
     @DELETE
     @Path("/manage/calls")
+    @Secured
     @Produces(MediaType.APPLICATION_JSON)
     @Operation(summary = "Clear the recorded calls",
             responses = {

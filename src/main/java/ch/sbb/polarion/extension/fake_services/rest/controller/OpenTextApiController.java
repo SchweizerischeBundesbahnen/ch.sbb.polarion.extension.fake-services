@@ -2,6 +2,7 @@ package ch.sbb.polarion.extension.fake_services.rest.controller;
 
 import ch.sbb.polarion.extension.fake_services.rest.model.opentext.Container;
 import ch.sbb.polarion.extension.fake_services.rest.model.opentext.Upload;
+import ch.sbb.polarion.extension.generic.rest.filter.Secured;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.Parameter;
 import io.swagger.v3.oas.annotations.media.Content;
@@ -279,6 +280,7 @@ public class OpenTextApiController {
 
     @GET
     @Path("/manage/users")
+    @Secured
     @Produces(MediaType.APPLICATION_JSON)
     @Operation(summary = "Get all users",
             responses = {
@@ -297,6 +299,7 @@ public class OpenTextApiController {
 
     @POST
     @Path("/manage/users")
+    @Secured
     @Produces(MediaType.APPLICATION_JSON)
     @Operation(summary = "Add a new user",
             responses = {
@@ -329,6 +332,7 @@ public class OpenTextApiController {
 
     @DELETE
     @Path("/manage/users/{username}")
+    @Secured
     @Produces(MediaType.APPLICATION_JSON)
     @Operation(summary = "Delete a user",
             responses = {
@@ -358,6 +362,7 @@ public class OpenTextApiController {
 
     @GET
     @Path("/manage/uploads")
+    @Secured
     @Produces(MediaType.APPLICATION_JSON)
     @Operation(summary = "Get all uploads",
             responses = {
@@ -376,6 +381,7 @@ public class OpenTextApiController {
 
     @DELETE
     @Path("/manage/uploads")
+    @Secured
     @Produces(MediaType.APPLICATION_JSON)
     @Operation(summary = "Clear all uploads",
             responses = {
@@ -404,6 +410,7 @@ public class OpenTextApiController {
 
     @GET
     @Path("/manage/containers")
+    @Secured
     @Produces(MediaType.APPLICATION_JSON)
     @Operation(summary = "Get all containers",
             responses = {
@@ -422,6 +429,7 @@ public class OpenTextApiController {
 
     @DELETE
     @Path("/manage/containers")
+    @Secured
     @Produces(MediaType.APPLICATION_JSON)
     @Operation(summary = "Clear containers",
             responses = {
@@ -450,6 +458,7 @@ public class OpenTextApiController {
 
     @GET
     @Path("/manage/tickets")
+    @Secured
     @Produces(MediaType.APPLICATION_JSON)
     @Operation(summary = "Get all tickets",
             responses = {
@@ -468,6 +477,7 @@ public class OpenTextApiController {
 
     @DELETE
     @Path("/manage/tickets")
+    @Secured
     @Produces(MediaType.APPLICATION_JSON)
     @Operation(summary = "Clear tickets",
             responses = {
