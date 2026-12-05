@@ -1,5 +1,27 @@
 # Changelog
 
+## [4.0.0](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/compare/v3.2.0...v4.0.0) (2026-12-05)
+
+
+### ⚠ BREAKING CHANGES
+
+* the extension requires Polarion 2612.
+
+### Features
+
+* build against Polarion 2612 ([#280](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/issues/280)) ([e306d29](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/commit/e306d294b9c0985f02a28f6c1953054757111221)), closes [#279](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/issues/279)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @vitejs/plugin-react to v6.3.1 ([#289](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/issues/289)) ([655fd09](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/commit/655fd09e530786aa5d3ec1ec7980b1d077d089df))
+* **deps:** update dependency ch.sbb.polarion.extensions:ch.sbb.polarion.extension.aad-synchronizer to v6.2.0 ([#282](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/issues/282)) ([9728392](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/commit/9728392dbfa8c68bb8f8621a7fbcb23cf8bd1d73))
+* **deps:** update dependency ch.sbb.polarion.extensions:ch.sbb.polarion.extension.generic to v17.0.1 ([#285](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/issues/285)) ([eb7be21](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/commit/eb7be21c2a3a9f493b2963f6cc431b038f498d6b))
+* **deps:** update dependency globals to v17.15.0 ([#287](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/issues/287)) ([f777b3d](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/commit/f777b3d7cbfb206a5086a8bae68080933b0277e3))
+* **deps:** update dependency playwright to v1.65.2 ([#286](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/issues/286)) ([ea35b2f](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/commit/ea35b2f126f8db2df16fc5182e5d0f70c329ec56))
+* **deps:** update dependency vite to v8.4.1 ([#288](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/issues/288)) ([846a5ae](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/commit/846a5ae547a475b28b006f3b4d1eb5328dc7570e))
+* require a Polarion token on the management endpoints ([#284](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/issues/284)) ([f788062](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/commit/f7880625a60bd2275361e7d2a2d85fef815c561b)), closes [#283](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/issues/283)
+
 ## [3.2.0](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/compare/v3.1.0...v3.2.0) (2026-12-02)
 
 
