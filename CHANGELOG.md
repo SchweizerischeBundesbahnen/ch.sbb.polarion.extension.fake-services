@@ -1,5 +1,13 @@
 # Changelog
 
+## [4.0.1](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/compare/v4.0.0...v4.0.1) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** update dependency typescript-eslint to v8.75.0 ([#297](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/issues/297)) ([0f05c74](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/commit/0f05c74c0180ff6eecec422af4d942ec1cc78619))
+* update generic to 17.0.4 ([#295](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/issues/295)) ([485bd3d](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/commit/485bd3d98e42b80796bfc70891c40c9e6fcf8263))
+
 ## [4.0.0](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/compare/v3.2.0...v4.0.0) (2026-12-07)
 
 
