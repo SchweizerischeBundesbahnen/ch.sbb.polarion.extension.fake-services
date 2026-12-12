@@ -1,5 +1,14 @@
 # Changelog
 
+## [4.0.2](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/compare/v4.0.1...v4.0.2) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @trivago/prettier-plugin-sort-imports to v6.1.0 ([#302](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/issues/302)) ([3456cb3](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/commit/3456cb3a9a3a72c7c9bbdc77ab7432e7f3c336ee))
+* **deps:** update dependency ch.sbb.polarion.extensions:ch.sbb.polarion.extension.aad-synchronizer to v7.0.1 ([#299](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/issues/299)) ([39f1f89](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/commit/39f1f89c6227ace57762ff1b24ab1841a79d8a58))
+* **deps:** update dependency vite to v8.4.2 ([#300](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/issues/300)) ([529c909](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/commit/529c909a4105c6a87a9c902bdf4a12af7e171441))
+
 ## [4.0.1](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/compare/v4.0.0...v4.0.1) (2026-12-11)
 
 
