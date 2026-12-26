@@ -1,5 +1,29 @@
 # Changelog
 
+## [4.0.2](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/compare/v4.0.1...v4.0.2) (2026-12-26)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @trivago/prettier-plugin-sort-imports to v6.1.0 ([#302](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/issues/302)) ([3456cb3](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/commit/3456cb3a9a3a72c7c9bbdc77ab7432e7f3c336ee))
+* **deps:** update dependency @trivago/prettier-plugin-sort-imports to v6.1.2 ([#304](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/issues/304)) ([682484b](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/commit/682484b84ad74da91bdd1d9eb0f175f8931645f8))
+* **deps:** update dependency @trivago/prettier-plugin-sort-imports to v7 ([#309](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/issues/309)) ([c4c33b0](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/commit/c4c33b085d198c30bdf912d121017cc40ad89305))
+* **deps:** update dependency @types/node to v26.6.12 ([#305](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/issues/305)) ([2c09044](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/commit/2c09044b8f9354d3501227bb4e183642fb818318))
+* **deps:** update dependency @types/react to v19.3.4 ([#312](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/issues/312)) ([1ff30e9](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/commit/1ff30e9cd292bc7ae990dc199bc29548f6ba6532))
+* **deps:** update dependency @vitejs/plugin-react to v6.4.0 ([#324](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/issues/324)) ([c4974df](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/commit/c4974df7e16fa85eac27b82f36ab6a7c40fcd9c0))
+* **deps:** update dependency ch.sbb.polarion.extensions:ch.sbb.polarion.extension.aad-synchronizer to v7.0.1 ([#299](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/issues/299)) ([39f1f89](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/commit/39f1f89c6227ace57762ff1b24ab1841a79d8a58))
+* **deps:** update dependency eslint to v10.17.0 ([#308](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/issues/308)) ([1e433ed](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/commit/1e433ed519c24d79207703323716be3ec42b04e3))
+* **deps:** update dependency eslint-config-prettier to v10.2.0 ([#303](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/issues/303)) ([98ab19e](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/commit/98ab19ecb404c5f211f6b1a408e0f7dd939c7874))
+* **deps:** update dependency globals to v17.15.1 ([#321](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/issues/321)) ([32c9f90](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/commit/32c9f90081e077684061332560c1dfa0b0e60086))
+* **deps:** update dependency playwright to v1.66.0 ([#306](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/issues/306)) ([a2152bb](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/commit/a2152bbf60209c81d5a49405a35f9da4e0c0bf95))
+* **deps:** update dependency prettier to v3.10.3 ([#310](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/issues/310)) ([be8ced3](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/commit/be8ced397ea706855dfd4d76c14aab799b311dfc))
+* **deps:** update dependency typescript-eslint to v8.76.0 ([#313](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/issues/313)) ([b3530dc](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/commit/b3530dc60dc5239db7dc899e0fb6cfcb86db7d9e))
+* **deps:** update dependency typescript-eslint to v8.77.0 ([#322](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/issues/322)) ([2bbb88c](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/commit/2bbb88c8fceab77b14c4eb3c91b12b27247cef19))
+* **deps:** update dependency vite to v8.4.2 ([#300](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/issues/300)) ([529c909](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/commit/529c909a4105c6a87a9c902bdf4a12af7e171441))
+* **deps:** update dependency vite to v8.4.3 ([#311](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/issues/311)) ([77f9b2b](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/commit/77f9b2bc4ec5b7f6cf866704c67a6f240ceba6df))
+* **deps:** update dependency vite to v8.4.4 ([#314](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/issues/314)) ([2e66dc3](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/commit/2e66dc3b5918c2474ddb1282f996534d66bf153f))
+* **deps:** update dependency vite to v8.4.5 ([#320](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/issues/320)) ([9bac558](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/commit/9bac558a01e575ad61ff60e9353c0e0b620aa2bc))
+
 ## [4.0.1](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.fake-services/compare/v4.0.0...v4.0.1) (2026-12-11)
 
 
